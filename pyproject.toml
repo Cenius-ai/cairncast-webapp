@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cairncast"
+version = "1.0.0"
+description = "Log stacked-stone balance builds, the wind that met them and how stable they stood."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[project.scripts]
+cairncast = "cairncast:main"
+
+[tool.setuptools]
+py-modules = ["cairncast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
